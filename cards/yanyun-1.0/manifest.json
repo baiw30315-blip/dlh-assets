@@ -1,113 +1,71 @@
 {
   "format": "dlh-runtime-v1",
-  "version": "1.15",
-  "sequence": 175,
+  "version": "1.2",
+  "sequence": 186,
   "loaderApi": 1,
   "cardContract": "dlh-yanyun-1-worldbook-ten-shadows-v2",
   "saveContract": "rpg42-material-fulljson-v1",
   "requiresCardUpdate": false,
-  "notes": "多条剧情线可分别接入、暂搁与恢复；世界书 EJS 模板适配原版 Gemini 酒馆助手插件。",
+  "notes": "卷七·天下新增江湖邸报，可查盛会与待赴日程、按名录查探悬赏、选读江湖传闻。",
   "files": [
     {
       "id": "schema",
-      "path": "releases/1.15/scripts/schema-r171.js",
-      "bytes": 1725020,
-      "sha256": "0537b3edf57728eba3d731dbbcbbcb33236b397e0b519a4a1ab48cceff7f67f0"
+      "path": "releases/1.2/scripts/schema-r183.js",
+      "bytes": 1742186,
+      "sha256": "752286138c053caaace19b3ba3cea04ae2370027eea77006bd900804e79d4ba2"
     },
     {
       "id": "mvu-output",
-      "path": "releases/1.15/scripts/mvu-output-r171.js",
+      "path": "releases/1.2/scripts/mvu-output-r171.js",
       "bytes": 12986,
       "sha256": "1c0b0802e1242c8e12e9243ace6126a35f58f7a30bbca6d1c5e5b61188251007"
     },
     {
       "id": "snapshot-owner",
-      "path": "releases/1.15/scripts/snapshot-owner-r170.js",
+      "path": "releases/1.2/scripts/snapshot-owner-r170.js",
       "bytes": 2906,
       "sha256": "0fd683918d359c5929ee9295cbccf303b97604f07f59db055016f39eeac7931e"
     },
     {
       "id": "npc-growth",
-      "path": "releases/1.15/scripts/npc-growth-r170.js",
+      "path": "releases/1.2/scripts/npc-growth-r170.js",
       "bytes": 5768,
       "sha256": "839fc4cbbeb0d886d28d45392d053b32f376e7fa1b9a88f69bce262a9036e1ab"
     },
     {
       "id": "prompt-budget",
-      "path": "releases/1.15/scripts/prompt-budget-r170.js",
+      "path": "releases/1.2/scripts/prompt-budget-r170.js",
       "bytes": 80668,
       "sha256": "a7b2af7ae5747f66ed2e0772c9c941316b86dd53e7029528858199778d6dc9c8"
     },
     {
       "id": "hud",
-      "path": "releases/1.15/scripts/hud-r174.js",
-      "bytes": 7740550,
-      "sha256": "99770e7f3bb267af7e39c8e6f82134b3172a474a065bd841dd7ffb60ac3b593d"
+      "path": "releases/1.2/scripts/hud-r186.js",
+      "bytes": 9479284,
+      "sha256": "eeea3c970ef5ee4d67b93ad156410f70e5aa6d27bff687e1760722e1a32c61d7"
     }
   ],
-  "worldbookRevision": "3177eb11da89c681165c70050eb8d9473ed968fb669bbde282fb62aa289beab3",
+  "worldbookRevision": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac",
   "worldbookHistory": [
     {
-      "path": "worldbook/history/4b5b174ead9404accaa42cf16bd13f8dd4125c2ada817b8e16f2411153c81737.json",
-      "from": "f729c736d9daf3e1133c4e73fad2313a8f15fb54ad048bcaa5d5349aff70f770",
-      "bytes": 39492,
-      "sha256": "4b5b174ead9404accaa42cf16bd13f8dd4125c2ada817b8e16f2411153c81737",
-      "to": "91debaa7cae208f82638bdd53b31bee8fa8257dcb1babed33f54811bc3cd6c5e"
+      "path": "worldbook/history/41313ffdb4f25766267193f2b79142e2bbf53f873e43f381adad78f4328dfedb.json",
+      "from": "dfc65085e9cf7aeabaf9212f55cf2ca713e6b3b90df622a5f372bcf44fcab8b7",
+      "sha256": "41313ffdb4f25766267193f2b79142e2bbf53f873e43f381adad78f4328dfedb",
+      "bytes": 1050104,
+      "to": "008f1159d0cbca1ee5f466ae2e86b90d17aecd43f563ebc6b59f21ca78abe0fd"
     },
     {
-      "path": "worldbook/history/1c04329a60bff11f8c754cbb275c7c110c5aad83f53039a483b20e3371f2b707.json",
-      "from": "91debaa7cae208f82638bdd53b31bee8fa8257dcb1babed33f54811bc3cd6c5e",
-      "bytes": 2005,
-      "sha256": "1c04329a60bff11f8c754cbb275c7c110c5aad83f53039a483b20e3371f2b707",
-      "to": "b74bae67ab933feb443b2af630c4b96edbabcdaa5ddab0bb842b5cdaa49c85ff"
-    },
-    {
-      "path": "worldbook/history/c598b336f4f07829d6a70706081193b4b2307b2c9b3736d611e696ea19594ec6.json",
-      "from": "b74bae67ab933feb443b2af630c4b96edbabcdaa5ddab0bb842b5cdaa49c85ff",
-      "bytes": 91346,
-      "sha256": "c598b336f4f07829d6a70706081193b4b2307b2c9b3736d611e696ea19594ec6",
-      "to": "89d5b7a9dac1d0aa8c2d52ddbeafdbc5746b01482a022bc30530ef268a51766f"
-    },
-    {
-      "path": "worldbook/history/9d720652c28d5a2d3bfa38ebe088e772db37478be4425c7e887cba3b635fe81e.json",
-      "from": "89d5b7a9dac1d0aa8c2d52ddbeafdbc5746b01482a022bc30530ef268a51766f",
-      "bytes": 82738,
-      "sha256": "9d720652c28d5a2d3bfa38ebe088e772db37478be4425c7e887cba3b635fe81e",
-      "to": "049661d3853aa8e69a34f106b529ff6a95e138e95c1288fa32c0fd8c3bb27d08"
-    },
-    {
-      "path": "worldbook/history/d840914e96e523ea85a373157812592371434a6202b15cc5f6d68a88979ad4dd.json",
-      "from": "049661d3853aa8e69a34f106b529ff6a95e138e95c1288fa32c0fd8c3bb27d08",
-      "bytes": 82885,
-      "sha256": "d840914e96e523ea85a373157812592371434a6202b15cc5f6d68a88979ad4dd",
-      "to": "b64a9accfd4ae10116915aa6bbadcaf9b52d4abf13d83d560c62cf79978c6462"
-    },
-    {
-      "path": "worldbook/history/71f0e51c4cd31f104f420ac796a5c8f0a90a7c5616222c41cc834536a6a6c7f4.json",
-      "from": "b64a9accfd4ae10116915aa6bbadcaf9b52d4abf13d83d560c62cf79978c6462",
-      "bytes": 84508,
-      "sha256": "71f0e51c4cd31f104f420ac796a5c8f0a90a7c5616222c41cc834536a6a6c7f4",
-      "to": "e36fc42e20340eb7bf6258743d7dc99c74bef95a6a228b62f49fd79bb7a8534a"
-    },
-    {
-      "path": "worldbook/history/f7eac5965b658782286137e1cceace709cfb668a05899bf0d87a08e09b03393d.json",
-      "from": "e36fc42e20340eb7bf6258743d7dc99c74bef95a6a228b62f49fd79bb7a8534a",
-      "sha256": "f7eac5965b658782286137e1cceace709cfb668a05899bf0d87a08e09b03393d",
-      "bytes": 3115209,
-      "to": "3177eb11da89c681165c70050eb8d9473ed968fb669bbde282fb62aa289beab3"
-    },
-    {
-      "path": "worldbook/history/8a4b7561c747a1b0bdf41b511262011de1d245bb6d4063932aeaa8c882981390.json",
-      "from": "fd56be7a939c72be2f727129e3fd3970f0cb71b944d34ba5ede6ddc30f53bebd",
-      "bytes": 3101369,
-      "sha256": "8a4b7561c747a1b0bdf41b511262011de1d245bb6d4063932aeaa8c882981390",
-      "to": "3177eb11da89c681165c70050eb8d9473ed968fb669bbde282fb62aa289beab3"
+      "path": "worldbook/history/71231a9d145eecb6ec6550aea5c556497db3266f87ad0e13940aa8519a323411.json",
+      "from": "008f1159d0cbca1ee5f466ae2e86b90d17aecd43f563ebc6b59f21ca78abe0fd",
+      "sha256": "71231a9d145eecb6ec6550aea5c556497db3266f87ad0e13940aa8519a323411",
+      "bytes": 4678,
+      "to": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac"
     }
   ],
   "worldbook": {
-    "path": "releases/1.15/worldbook/patch.json",
-    "from": "e36fc42e20340eb7bf6258743d7dc99c74bef95a6a228b62f49fd79bb7a8534a",
-    "sha256": "f7eac5965b658782286137e1cceace709cfb668a05899bf0d87a08e09b03393d",
-    "bytes": 3115209
+    "path": "releases/1.2/worldbook/patch.json",
+    "from": "008f1159d0cbca1ee5f466ae2e86b90d17aecd43f563ebc6b59f21ca78abe0fd",
+    "sha256": "71231a9d145eecb6ec6550aea5c556497db3266f87ad0e13940aa8519a323411",
+    "bytes": 4678
   }
 }

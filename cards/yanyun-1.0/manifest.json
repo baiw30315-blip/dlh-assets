@@ -1,51 +1,51 @@
 {
   "format": "dlh-runtime-v1",
-  "version": "1.2",
-  "sequence": 188,
+  "version": "1.25",
+  "sequence": 189,
   "loaderApi": 2,
   "cardContract": "dlh-yanyun-1-worldbook-ten-shadows-v2",
   "saveContract": "rpg42-material-fulljson-v1",
   "requiresCardUpdate": false,
-  "notes": "开战字段常驻变量更新规则；不完整的开战声明保留原战斗状态，并提示缺少的敌人与字段。",
+  "notes": "原作 v4.5 人物、势力、大理与八条剧情线接入。卡内更新可启用世界书与调度；三种新开局须导入 Build 189 完整卡。",
   "files": [
     {
       "id": "schema",
-      "path": "releases/1.2/scripts/schema-r188.js",
-      "bytes": 1745642,
-      "sha256": "6d2a47ea9b305f0605e9e3149c183d7acf0a43f48d3790da75baaff88fe88d8f"
+      "path": "releases/1.25/scripts/schema-r189.js",
+      "bytes": 1747380,
+      "sha256": "a0fffb5e77c98b1f5b34e695ed6fd4cd25b28b051938353d419a99f3870509cf"
     },
     {
       "id": "mvu-output",
-      "path": "releases/1.2/scripts/mvu-output-r171.js",
+      "path": "releases/1.25/scripts/mvu-output-r171.js",
       "bytes": 12986,
       "sha256": "1c0b0802e1242c8e12e9243ace6126a35f58f7a30bbca6d1c5e5b61188251007"
     },
     {
       "id": "snapshot-owner",
-      "path": "releases/1.2/scripts/snapshot-owner-r170.js",
+      "path": "releases/1.25/scripts/snapshot-owner-r170.js",
       "bytes": 2906,
       "sha256": "0fd683918d359c5929ee9295cbccf303b97604f07f59db055016f39eeac7931e"
     },
     {
       "id": "npc-growth",
-      "path": "releases/1.2/scripts/npc-growth-r170.js",
+      "path": "releases/1.25/scripts/npc-growth-r170.js",
       "bytes": 5768,
       "sha256": "839fc4cbbeb0d886d28d45392d053b32f376e7fa1b9a88f69bce262a9036e1ab"
     },
     {
       "id": "prompt-budget",
-      "path": "releases/1.2/scripts/prompt-budget-r170.js",
+      "path": "releases/1.25/scripts/prompt-budget-r170.js",
       "bytes": 80668,
       "sha256": "a7b2af7ae5747f66ed2e0772c9c941316b86dd53e7029528858199778d6dc9c8"
     },
     {
       "id": "hud",
-      "path": "releases/1.2/scripts/hud-r186.js",
-      "bytes": 9479284,
-      "sha256": "eeea3c970ef5ee4d67b93ad156410f70e5aa6d27bff687e1760722e1a32c61d7"
+      "path": "releases/1.25/scripts/hud-r189.js",
+      "bytes": 9629566,
+      "sha256": "333a902b01d1ad501562df8ac37f83e1ca6b174eeeb6f392ea51c0dca17b8f52"
     }
   ],
-  "worldbookRevision": "173332032ca392610bd27a4c3303018e98b212da9aead36a8a0b148e5dba2f64",
+  "worldbookRevision": "64824978f96a18d2538fff797bc39f1832f4dbb017528fb6ff12d97e3d95d054",
   "worldbookHistory": [
     {
       "path": "worldbook/history/41313ffdb4f25766267193f2b79142e2bbf53f873e43f381adad78f4328dfedb.json",
@@ -67,12 +67,19 @@
       "to": "173332032ca392610bd27a4c3303018e98b212da9aead36a8a0b148e5dba2f64",
       "sha256": "83690ba1ad58d7bbbc2eb19285e1169412d6ec912524abb0dbc0fecc1e45e84b",
       "bytes": 85090
+    },
+    {
+      "from": "173332032ca392610bd27a4c3303018e98b212da9aead36a8a0b148e5dba2f64",
+      "to": "64824978f96a18d2538fff797bc39f1832f4dbb017528fb6ff12d97e3d95d054",
+      "path": "worldbook/history/02090ea419492bfdfd2dd4373a0b2bcd6bcd0b5c8f1f60bc64205c35d2abae48.json",
+      "sha256": "02090ea419492bfdfd2dd4373a0b2bcd6bcd0b5c8f1f60bc64205c35d2abae48",
+      "bytes": 2026758
     }
   ],
   "worldbook": {
-    "path": "releases/1.2/worldbook/patch.json",
-    "from": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac",
-    "sha256": "83690ba1ad58d7bbbc2eb19285e1169412d6ec912524abb0dbc0fecc1e45e84b",
-    "bytes": 85090
+    "from": "173332032ca392610bd27a4c3303018e98b212da9aead36a8a0b148e5dba2f64",
+    "path": "releases/1.25/worldbook/patch.json",
+    "sha256": "02090ea419492bfdfd2dd4373a0b2bcd6bcd0b5c8f1f60bc64205c35d2abae48",
+    "bytes": 2026758
   }
 }

@@ -1,18 +1,18 @@
 {
   "format": "dlh-runtime-v1",
   "version": "1.2",
-  "sequence": 186,
-  "loaderApi": 1,
+  "sequence": 188,
+  "loaderApi": 2,
   "cardContract": "dlh-yanyun-1-worldbook-ten-shadows-v2",
   "saveContract": "rpg42-material-fulljson-v1",
   "requiresCardUpdate": false,
-  "notes": "卷七·天下新增江湖邸报，可查盛会与待赴日程、按名录查探悬赏、选读江湖传闻。",
+  "notes": "开战字段常驻变量更新规则；不完整的开战声明保留原战斗状态，并提示缺少的敌人与字段。",
   "files": [
     {
       "id": "schema",
-      "path": "releases/1.2/scripts/schema-r183.js",
-      "bytes": 1742186,
-      "sha256": "752286138c053caaace19b3ba3cea04ae2370027eea77006bd900804e79d4ba2"
+      "path": "releases/1.2/scripts/schema-r188.js",
+      "bytes": 1745642,
+      "sha256": "6d2a47ea9b305f0605e9e3149c183d7acf0a43f48d3790da75baaff88fe88d8f"
     },
     {
       "id": "mvu-output",
@@ -45,7 +45,7 @@
       "sha256": "eeea3c970ef5ee4d67b93ad156410f70e5aa6d27bff687e1760722e1a32c61d7"
     }
   ],
-  "worldbookRevision": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac",
+  "worldbookRevision": "173332032ca392610bd27a4c3303018e98b212da9aead36a8a0b148e5dba2f64",
   "worldbookHistory": [
     {
       "path": "worldbook/history/41313ffdb4f25766267193f2b79142e2bbf53f873e43f381adad78f4328dfedb.json",
@@ -60,12 +60,19 @@
       "sha256": "71231a9d145eecb6ec6550aea5c556497db3266f87ad0e13940aa8519a323411",
       "bytes": 4678,
       "to": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac"
+    },
+    {
+      "path": "worldbook/history/83690ba1ad58d7bbbc2eb19285e1169412d6ec912524abb0dbc0fecc1e45e84b.json",
+      "from": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac",
+      "to": "173332032ca392610bd27a4c3303018e98b212da9aead36a8a0b148e5dba2f64",
+      "sha256": "83690ba1ad58d7bbbc2eb19285e1169412d6ec912524abb0dbc0fecc1e45e84b",
+      "bytes": 85090
     }
   ],
   "worldbook": {
     "path": "releases/1.2/worldbook/patch.json",
-    "from": "008f1159d0cbca1ee5f466ae2e86b90d17aecd43f563ebc6b59f21ca78abe0fd",
-    "sha256": "71231a9d145eecb6ec6550aea5c556497db3266f87ad0e13940aa8519a323411",
-    "bytes": 4678
+    "from": "441cfa0623987dd353c20c67bf3717b759a664afadc35dbed2ac975f49522cac",
+    "sha256": "83690ba1ad58d7bbbc2eb19285e1169412d6ec912524abb0dbc0fecc1e45e84b",
+    "bytes": 85090
   }
 }
